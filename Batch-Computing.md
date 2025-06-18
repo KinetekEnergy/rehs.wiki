@@ -1,0 +1,1 @@
+Explore [this](https://github.com/sdsc-complecs/batch-computing) repository to learn more about how batch computing works and how to use `sbatch`.
