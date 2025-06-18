@@ -13,3 +13,9 @@ Install the MLCFlow library by going [here](https://docs.mlcommons.org/mlcflow/i
 Note: the installation documentation might ask you to install some dependencies with `apt` or `apt-get`. However, you most likely won't have superuser (sudo) privileges. Instead, use conda to install those packages.
 
 Note: the documentation might ask you to create a venv. Do not do this. A venv is python's version of a virtual environment, which is unnecessary because we are already using a conda environment.
+
+# Benchmark Variants
+
+## Onnx
+
+Install Onnx [here](https://pypi.org/project/onnxruntime/) using `pip`.
