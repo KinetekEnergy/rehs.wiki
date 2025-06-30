@@ -42,3 +42,32 @@ galyleo launch --account <your account> --partition gpu-debug --cpus 10 --memory
 Make sure to replace `<your account>` with your actual account username.
 
 Open the URL it gives you in your browser.
+
+### Tips
+
+- Use JupyterLab's terminal app to run commands within your conda environment (ex: `pip install mlcflow`).
+- You can install more things in conda if needed
+- If you need to start from scratch, you can close the JupyterLab session and change the YAML file. Then, start a new session and it will rebuild the environment.
+
+### Conda Verification
+
+Check your conda environments:
+
+```bash
+conda env list
+```
+
+Enter the `mlcflow-dev` environment:
+
+```bash
+conda activate mlcflow-dev
+```
+
+Check the installed packages:
+
+```bash
+conda list
+```
+
+# Set up MLCFlow
+
