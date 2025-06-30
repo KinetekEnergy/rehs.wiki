@@ -10,7 +10,7 @@ Put the location of galyleo in the path environment variable. You can add it do 
 export PATH="/cm/shared/apps/sdsc/galyleo:${PATH}"
 ```
 
-### Conda
+## Conda
 
 See the Conda guide for installing conda. We will use the following YAML file:
 
@@ -43,12 +43,6 @@ Make sure to replace `<your account>` with your actual account username.
 
 Open the URL it gives you in your browser.
 
-### Tips
-
-- Use JupyterLab's terminal app to run commands within your conda environment (ex: `pip install mlcflow`).
-- You can install more things in conda if needed
-- If you need to start from scratch, you can close the JupyterLab session and change the YAML file. Then, start a new session and it will rebuild the environment.
-
 ### Conda Verification
 
 Check your conda environments:
@@ -68,6 +62,12 @@ Check the installed packages:
 ```bash
 conda list
 ```
+
+## Tips
+
+- Use JupyterLab's terminal app to run commands within your conda environment (ex: `pip install mlcflow`).
+- You can install more things in conda if needed
+- If you need to start from scratch, you can close the JupyterLab session and change the YAML file. Then, start a new session and it will rebuild the environment.
 
 # Set up MLCFlow
 
