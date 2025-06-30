@@ -1,0 +1,1 @@
+When creating your bash script on Expanse, make sure to use [this styleguide](https://google.github.io/styleguide/shellguide.html) to keep things consistent.
