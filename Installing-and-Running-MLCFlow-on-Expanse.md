@@ -14,7 +14,7 @@ export PATH="/cm/shared/apps/sdsc/galyleo:${PATH}"
 
 See the Conda guide for installing conda. We will use the following YAML file:
 
-```
+```yml
 name: mlcflow-dev
 
 channels:
