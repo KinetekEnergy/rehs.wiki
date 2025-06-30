@@ -8,7 +8,7 @@ Create your conda environment. You can use a YAML configuration file if it is pr
 
 ## Managing Conda Environments
 
-Check ![this article](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) to learn more.
+Check [this article](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) to learn more.
 
 # MLCFlow
 
