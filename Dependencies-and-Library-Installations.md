@@ -6,6 +6,10 @@ Do `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh` 
 
 Create your conda environment. You can use a YAML configuration file if it is provided. Install baseline tools like `pip` or `python` or anything else which you will use.
 
+## Managing Conda Environments
+
+Check ![this article](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) to learn more.
+
 # MLCFlow
 
 Install the MLCFlow library by going [here](https://docs.mlcommons.org/mlcflow/install/).
