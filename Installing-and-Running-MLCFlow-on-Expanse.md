@@ -27,6 +27,7 @@ dependencies:
   - jupyterlab
   - cudatoolkit=11.8
   - cudnn
+  - nvidia::cuda
 ```
 
 Save it as `mlcflow-dev.yaml`. 
