@@ -28,6 +28,9 @@ dependencies:
   - cudatoolkit=11.8
   - cudnn
   - nvidia::cuda
+  - numpy=1.26.4
+  - mlcflow
+  - mlc-scripts
 ```
 
 Save it as `mlcflow-dev.yaml`. 
@@ -94,6 +97,8 @@ When asked to select the python path, make sure to select the one which is in th
 ```bash
 pip install mlcflow
 export MLC_SCRIPT_EXTRA_CMD="--adr.python.name=mlperf"
+export MLC_REPOS="${SLURM_TMPDIR}"
+mlc run script --tags="get,python,python3,get-python,get-python3,_custom-path.$(which python)"
 ```
 
 # Verify With a Test Command
