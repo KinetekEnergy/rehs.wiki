@@ -8,10 +8,10 @@ Still unsure? Don't worry!
 
 A container is a tool used in software development. Often times, developers will run into the following scenario:
 
-A: "Hey! Here is my code! Try running it on your computer."
-B: "Sure thing. Hmm, it doesn't seem to work."
-A: "Well, it works on my machine."
-B: "Well, it doesn't work on mine."
+- A: "Hey! Here is my code! Try running it on your computer."
+- B: "Sure thing. Hmm, it doesn't seem to work."
+- A: "Well, it works on my machine."
+- B: "Well, it doesn't work on mine."
 
 A container solves that problem, aiming to get software to run reliably when moved between different computing environments. A container can be thought of as a moving box: you can put all of your code, libraries, dependencies, etc. into the box. When you want to move to a different computer, simply pick up the box and plop it down where you like. It doesn't matter what computer you're using, because everything that was in the box will still run inside the same box. And, the box keeps things clean so if you mess up something, it won't mess anything else up.
 
