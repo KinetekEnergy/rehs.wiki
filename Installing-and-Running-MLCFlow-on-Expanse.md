@@ -1,6 +1,6 @@
 # Create a JupyterLab Session
 
-## Galyleo
+## [Galyleo](https://github.com/sdsc/galyleo)
 
 We will launch a JupyterLab on Expanse with [galyleo](https://github.com/mkandes/galyleo).
 
