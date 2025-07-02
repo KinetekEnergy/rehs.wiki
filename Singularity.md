@@ -29,7 +29,7 @@ Do you currently use Docker, but need to use Singularity? Don't worry! Singulari
 The following command can be used to:
 * Build a container using a Singularity definition filed (Singularity's version of a Dockerfile)
 * Download and assemble an existing Singularity container
-* **Convert a container from one format to another (ex: Docker -> Singularity)**
+* --> **Convert a container from one format to another (ex: Docker -> Singularity)** <--
 
 ```bash
 singularity build <command> [command options]
