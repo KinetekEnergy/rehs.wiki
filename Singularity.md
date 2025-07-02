@@ -22,6 +22,19 @@ We mentioned that Singularity is like Docker. So, why not use Docker? As mention
 * Singularity works better for batch workflows.
 * Singularity is better for parallel workflows on the HPC systems.
 
+# Docker -> Singularity
+
+Do you currently use Docker, but need to use Singularity? Don't worry! Singularity can automatically (for the most part) convert a Docker container into a Singularity one.
+
+The following command can be used to:
+* Build a container using a Singularity definition filed (Singularity's version of a Dockerfile)
+* Download and assemble an existing Singularity container
+* **Convert a container from one format to another (ex: Docker -> Singularity)**
+
+```bash
+singularity build <command> [command options]
+```
+
 # Further Reading
 
 * [Singularity User Guide](https://docs.sylabs.io/guides/4.3/user-guide/)
