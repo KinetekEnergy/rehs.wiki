@@ -71,3 +71,46 @@ conda list
 
 # Set up MLCFlow
 
+Make sure you are in the `mlcflow-dev` conda environment.
+
+Install MLCFlow:
+
+```bash
+pip install mlcflow
+```
+
+# Run MLPerf Benchmarks w/MLCFlow
+
+Install dependencies with `mlcr`:
+
+```bash
+pip install mlc-scripts
+mlcr install,python-venv --name=mlperf
+```
+
+When asked to select the python path, make sure to select the one which is in the mlcflow-dev conda environment. It will probably be something like `/scratch/<user>/<job_###>/miniconda3/envs/mlcflow-dev/bin/python3`.
+
+```bash
+pip install mlcflow
+export MLC_SCRIPT_EXTRA_CMD="--adr.python.name=mlperf"
+```
+
+# Verify With a Test Command
+
+Run the following example command to see if everything works:
+
+```bash
+mlcr run-mlperf,inference,_find-performance,_full,_r5.0-dev \
+--model=resnet50 \
+--implementation=cpp \
+--framework=onnxruntime \
+--category=datacenter \
+--scenario=Offline \
+--execution_mode=test \
+--device=cpu  \
+--quiet \
+--test_query_count=1000 --rerun
+```
+
+# References:
+- [https://github.com/mkandes/notes/blob/main/2025/06/27.md](https://github.com/mkandes/notes/blob/main/2025/06/27.md)
